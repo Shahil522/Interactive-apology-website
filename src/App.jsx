@@ -26,7 +26,9 @@ function App() {
 
       {!showQuestion && !showFinal && (
         <Frame
+          type={story[current].type}
           image={story[current].image}
+          videos={story[current].videos}
           text={story[current].text}
           onNext={() => {
             if (current === story.length - 1) {
